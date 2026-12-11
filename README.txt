@@ -1,0 +1,1 @@
+Execute python -m http.server 8080 nesta pasta e acesse http://localhost:8080. As mídias foram extraídas do HTML original. O instalador não está incluído.
