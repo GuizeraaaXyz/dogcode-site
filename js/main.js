@@ -15,7 +15,7 @@ try{const r=await fetch(a.href,{method:'HEAD'});
 if(!r.ok||r.headers.get('content-type')?.includes('text/html'))throw Error();
 const link=document.createElement('a');
 link.href=a.href;
-link.download='Dogcode_2.1.6_x64-setup.exe';
+link.download='LucentObsidian_3.0.0_x64-setup.exe';
 link.click();
 s.textContent='Download solicitado.'}catch{s.textContent='Instalador ainda não publicado. Volte em breve.'}});
 
